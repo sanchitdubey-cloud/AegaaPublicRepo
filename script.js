@@ -77,3 +77,14 @@ document.addEventListener('DOMContentLoaded', () => {
     lazyImages.forEach(img => img.src = img.dataset.src);
   }
 });
+
+// Handle Buy Now button clicks
+document.querySelectorAll('.buy-btn').forEach(button => {
+  button.addEventListener('click', function(e) {
+    e.preventDefault();
+    const priceElement = this.previousElementSibling;
+    const price = priceElement ? priceElement.innerText.trim() : '';
+    alert(`Adding to cart – ${price} USD`);
+    // TODO: integrate with payment gateway or cart logic
+  });
+});

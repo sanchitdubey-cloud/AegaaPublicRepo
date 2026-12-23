@@ -191,6 +191,29 @@ img {
   font-size: 0.95rem;
 }
 
+/* Price display for products */
+.product-info .price {
+  font-size: 1.2rem;
+  color: #e76f51;
+  margin-top: 0.5rem;
+}
+
+/* Buy now button */
+.buy-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #e76f51;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+  transition: background 0.3s ease;
+}
+.buy-btn:hover {
+  background: #d45a3c;
+}
+}
+
 /* ========================================
    About Section
    ======================================== */
