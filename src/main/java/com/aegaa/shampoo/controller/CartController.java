@@ -2,7 +2,6 @@ package com.aegaa.shampoo.controller;
 
 import com.aegaa.shampoo.model.*;
 import org.springframework.stereotype.*;
-import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
 import javax.servlet.http.HttpSession;
 import java.util.*;
@@ -49,12 +48,6 @@ public class CartController {
         }
         model.put("total", total);
         return model;
-    }
-
-    @GetMapping
-    public String getCart(Model model) {
-        // model already populated by @ModelAttribute; just return a view name (unused in API mode)
-        return "cart";
     }
 
     @PostMapping("/add")
