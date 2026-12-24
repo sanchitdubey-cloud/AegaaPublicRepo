@@ -36,7 +36,7 @@ public class CartController {
         public double priceInr; // rupees
     }
 
-    // Initialise an empty cart on every request (model attribute)
+    // Initialise an empty cart on every request (model attribute not needed)
     @ModelAttribute("cart")
     public Map<String,Object> cartModel(HttpSession session) {
         List<Map<String,Object>> items = getCart(session);
