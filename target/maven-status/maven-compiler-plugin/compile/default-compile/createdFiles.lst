@@ -1,0 +1,4 @@
+com\aegaa\shampoo\controller\CustomerController.class
+com\aegaa\shampoo\ShampooApplication.class
+com\aegaa\shampoo\model\Customer.class
+com\aegaa\shampoo\repository\CustomerRepository.class
