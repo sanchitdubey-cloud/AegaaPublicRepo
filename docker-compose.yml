@@ -1,0 +1,36 @@
+version: "3.8"
+
+services:
+  # MySQL database service
+  db:
+    image: mysql:8.3
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: secret
+      MYSQL_DATABASE: aegaa
+      MYSQL_USER: aegaa
+      MYSQL_PASSWORD: secret
+    ports:
+      - "3306:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+
+  # Spring Boot application
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - db
+    environment:
+      # The Spring Boot app will read these from application.properties,
+      # but we can also override via environment if needed.
+      SPRING_DATASOURCE_URL: jdbc:mysql://db:3306/aegaa?createDatabaseIfNotTrack=true
+      SPRING_DATASOURCE_USERNAME: aegaa
+      SPRING_DATASOURCE_PASSWORD: secret
+    ports:
+      - "8080:8080"
+    # If you want the static web files to be served from the host, you could mount them,
+    # but the current Dockerfile copies them into the jar's static folder.
+
+volumes:
+  db_data:
