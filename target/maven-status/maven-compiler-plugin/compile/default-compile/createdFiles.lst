@@ -1,4 +1,12 @@
-com\aegaa\shampoo\controller\CustomerController.class
-com\aegaa\shampoo\ShampooApplication.class
+com\aegaa\shampoo\controller\OrderController$OrderDto.class
+com\aegaa\shampoo\model\OrderItem.class
+com\aegaa\shampoo\controller\OrderController.class
+com\aegaa\shampoo\controller\CartController$AddItem.class
 com\aegaa\shampoo\model\Customer.class
+com\aegaa\shampoo\model\Order.class
+com\aegaa\shampoo\controller\CustomerController.class
+com\aegaa\shampoo\repository\OrderRepository.class
+com\aegaa\shampoo\ShampooApplication.class
+com\aegaa\shampoo\controller\CartController.class
 com\aegaa\shampoo\repository\CustomerRepository.class
+com\aegaa\shampoo\model\OrderStatus.class

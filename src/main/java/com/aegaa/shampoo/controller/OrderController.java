@@ -24,8 +24,10 @@ public class OrderController {
     }
 
     @GetMapping
-    public List<OrderDto> listByStatus(@RequestParam OrderStatus status) {
-        return orderRepo.findByStatus(status).stream()
+    public List<OrderDto> listByStatus(@RequestParam String status) {
+        return orderRepo.findAll().stream()
+                .filter(o -> o.getStatus() != null
+                        && o.getStatus().toString().equalsIgnoreCase(status))
                 .map(OrderDto::new)
                 .toList();
     }

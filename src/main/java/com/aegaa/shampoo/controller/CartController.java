@@ -2,6 +2,7 @@ package com.aegaa.shampoo.controller;
 
 import com.aegaa.shampoo.model.*;
 import org.springframework.stereotype.*;
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
 import javax.servlet.http.HttpSession;
 import java.util.*;
